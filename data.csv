@@ -1,0 +1,12 @@
+in:t1 min,out:Total glass Area,out:total solar radiation,out:minimum solar radiation,out:maximum solar radiation,out:average solar radiation,out:standard deviation,out:coefficient of variation,out:solarmeshwait,out:meshwait,img
+0,348.221527, kWh/m²,-999,-999,-999,-999,-999,2,480,https://drive.google.com/drive/folders/1pnxgck927qt13GSUfz7FlOt-7J73rxDL/t1min0.1_Perspective.png
+0.1,455.780588,28644.79 kWh/m²,0.371588,236.966128,46.085871,54.064785,1.173131,14,480,https://drive.google.com/drive/folders/1pnxgck927qt13GSUfz7FlOt-7J73rxDL/t1min0.1_Perspective.png
+0.2,600.504651,36583.03 kWh/m²,3.159105,236.966727,49.811299,50.334458,1.010503,14,480,https://drive.google.com/drive/folders/1pnxgck927qt13GSUfz7FlOt-7J73rxDL/t1min0.2_Perspective.png
+0.3,782.393716,47623.36 kWh/m²,16.103168,230.339297,54.887848,45.831834,0.835009,14,480,https://drive.google.com/drive/folders/1pnxgck927qt13GSUfz7FlOt-7J73rxDL/t1min0.3_Perspective.png
+0.4,1001.447783,61178.47 kWh/m²,16.103224,228.143911,57.453472,43.208119,0.752054,14,480,https://drive.google.com/drive/folders/1pnxgck927qt13GSUfz7FlOt-7J73rxDL/t1min0.4_Perspective.png
+0.5,1257.666853,77308.81 kWh/m²,15.85653,218.997222,59.630008,40.866453,0.685334,14,480,https://drive.google.com/drive/folders/1pnxgck927qt13GSUfz7FlOt-7J73rxDL/t1min0.5_Perspective.png
+0.6,1551.050926,96266.96 kWh/m²,15.035173,199.716967,61.433684,39.30398,0.639779,14,480,https://drive.google.com/drive/folders/1pnxgck927qt13GSUfz7FlOt-7J73rxDL/t1min0.6_Perspective.png
+0.7,1881.6,117716.07 kWh/m²,15.035134,202.753999,62.561696,39.860186,0.637134,14,480,https://drive.google.com/drive/folders/1pnxgck927qt13GSUfz7FlOt-7J73rxDL/t1min0.7_Perspective.png
+0.8,2249.314077,142840.01 kWh/m²,12.277399,205.729479,63.818177,41.032693,0.642962,14,480,https://drive.google.com/drive/folders/1pnxgck927qt13GSUfz7FlOt-7J73rxDL/t1min0.8_Perspective.png
+0.9,2654.193156,169113.04 kWh/m²,10.691377,234.806935,64.199859,43.427311,0.676439,14,480,https://drive.google.com/drive/folders/1pnxgck927qt13GSUfz7FlOt-7J73rxDL/t1min0.9_Perspective.png
+1,3096.237237,199726.5 kWh/m²,10.178578,235.125823,64.96984,44.658779,0.687377,14,480,https://drive.google.com/drive/folders/1pnxgck927qt13GSUfz7FlOt-7J73rxDL/t1min1_Perspective.png
